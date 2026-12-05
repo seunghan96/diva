@@ -18,6 +18,10 @@ LG AI Research
 Official code for the paper
 [*Not All Information Is Worth Asking For: Decision-Informed Information Seeking with LLMs*](https://arxiv.org/abs/2610.32181).
 
+## 📢 News
+
+- **[2026-12]** DIVA has been accepted as an **oral presentation** at the [AAAI-27 Workshop on Foundation Models and Generative AI for Finance (FinFM)](https://finfm.finhorizons.org/), Montréal, Canada, February 22, 2027.
+
 ---
 
 ## The information trap
